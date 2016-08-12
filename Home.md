@@ -2,6 +2,7 @@
 
 Utilities for converting DICOM file stacks to the Brain Imaging Data Structure (BIDS).
 
-dcm2bids.py
+[DICOM to BIDS Converter](DICOM to BIDS Converter)
 
-dcm2ndar.py
+[DICOM to NDAR Converter](DICOM to NDAR Converter)
+
