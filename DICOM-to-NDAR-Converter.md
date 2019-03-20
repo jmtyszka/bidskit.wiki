@@ -1,5 +1,0 @@
-## Dependencies
-
-## Installation
-
-## Quick start
